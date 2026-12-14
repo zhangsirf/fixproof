@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your bag · Daybreak Coffee</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      max-width: 1040px;
+      margin: auto;
+      padding: 0 6%;
+      color: #25382f;
+      background: #fffdf7;
+      font: 18px/1.4 Arial, sans-serif;
+      font-variant-numeric: tabular-nums;
+    }
+    header, .brand, .row, .stepper { display: flex; align-items: center; justify-content: space-between; }
+    header { padding: 24px 0; border-bottom: 1px solid #c7c9bc; }
+    .brand { gap: 10px; font: bold 34px Georgia, serif; letter-spacing: -1.5px; }
+    .bag { display: flex; align-items: center; gap: 10px; font-weight: bold; }
+    main {
+      display: grid;
+      grid-template-columns: 45% 1fr;
+      gap: 7%;
+      margin: 48px auto;
+      align-items: center;
+    }
+    .art { width: 100%; border-radius: 18px; }
+    h1 { font: bold 48px/1.1 Georgia, serif; margin: 0; letter-spacing: -2px; }
+    p { margin: 8px 0 28px; color: #626b60; }
+    .stepper { border: 1px solid #98a096; border-radius: 24px; }
+    button {
+      background: transparent;
+      width: 46px;
+      height: 44px;
+      border: 0;
+      border-radius: 50%;
+      font-size: 25px;
+      cursor: pointer;
+      color: inherit;
+    }
+    button:hover:enabled { background: #e6eadb; }
+    button:disabled { opacity: .4; cursor: default; }
+    #quantity { text-align: center; min-width: 2em; font-weight: bold; }
+    .line-item { border-bottom: 1px solid #c7c9bc; padding-bottom: 26px; margin-bottom: 24px; }
+    .row + .row { margin-top: 12px; }
+    .row.total {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid #c7c9bc;
+      font-size: 26px;
+      font-weight: bold;
+    }
+    #total { font-size: 42px; letter-spacing: -1.5px; }
+    @media (max-width: 740px) {
+      body { max-width: 500px; }
+      main { grid-template-columns: 1fr; gap: 24px; margin: 24px auto; }
+      .art { max-height: 220px; background: #f9dfa9; }
+      .brand { font-size: 24px; gap: 5px; }
+      h1 { font-size: 36px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg aria-hidden="true" width="42" height="36" viewBox="0 0 42 36">
+        <path d="M9 24a12 12 0 0 1 24 0Z" fill="#e25125"/>
+        <path d="M21 2v5M7 8l4 4M35 8l-4 4M1 20l4 1m36-1-4 1M5 29h32M12 34h18" stroke="#e25125" stroke-width="3"/>
+      </svg>
+      Daybreak
+    </div>
+    <div class="bag">
+      <svg aria-hidden="true" width="22" height="24" viewBox="0 0 22 24">
+        <path d="M3 8h16l2 14H1ZM7 11V6a4 4 0 1 1 8 0v5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      </svg>
+      Your bag
+    </div>
+  </header>
+  <main>
+    <svg class="art" role="img" aria-label="Orange bag of Daybreak House Blend coffee" viewBox="0 0 400 420">
+      <defs>
+        <linearGradient id="paper">
+          <stop stop-color="#cd401e"/><stop offset=".1" stop-color="#ff7940"/>
+          <stop offset=".6" stop-color="#f8632d"/><stop offset="1" stop-color="#dc461e"/>
+        </linearGradient>
+        <linearGradient id="sky" x2="0" y2="1">
+          <stop stop-color="#ffecc3"/><stop offset="1" stop-color="#f3d494"/>
+        </linearGradient>
+        <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+        <g id="bean">
+          <ellipse rx="14" ry="9" fill="#613324"/>
+          <path d="M-13 0Q-6-3 1 0T13 0" stroke="#301e14" stroke-width="2" fill="none"/>
+        </g>
+      </defs>
+      <rect width="400" height="420" fill="url(#sky)"/>
+      <ellipse cx="218" cy="359" rx="128" ry="14" fill="#9f632e" opacity=".45" filter="url(#soft)"/>
+      <path d="M293 56l16 53 13 236-29 18-15-34Z" fill="#a93820"/>
+      <path d="M293 78l15 31 14 236-11-9Z" fill="#cd461e"/>
+      <path d="M96 50h197l2 36 7 261-9 16H92l-9-16 12-261Z" fill="url(#paper)"/>
+      <path d="M96 56h197M96 62h197M95 81h199M95 85h199M92 350h200" stroke="#9f3621" opacity=".5" stroke-width="2"/>
+      <path d="M95 86l13 23-25 238ZM293 86l-16 31 25 230Z" fill="#ffb875" opacity=".3"/>
+      <rect x="113" y="110" width="164" height="197" rx="3" fill="#fff5d7"/>
+      <g text-anchor="middle" fill="#203c33">
+        <text x="195" y="147" font-family="Georgia, serif" font-weight="bold" font-size="32" letter-spacing="-1">Daybreak</text>
+        <text x="195" y="165" font-family="Arial, sans-serif" font-size="10" letter-spacing="3">COFFEE CO.</text>
+        <circle cx="195" cy="216" r="31" fill="#ff7434"/>
+        <path d="M113 237q48-37 90-17t74-12v44H113Z" fill="#95a273"/>
+        <path d="M113 222q52-12 94 7t70 2v21H113Z" fill="#426951"/>
+        <path d="M113 237c75 21 94-23 164-20v35H113Z"/>
+        <text x="195" y="277" font-family="Georgia, serif" font-size="19" font-weight="bold">House Blend</text>
+        <text x="195" y="294" font-family="Arial, sans-serif" font-size="10" letter-spacing="1">WHOLE BEAN · 340 g</text>
+      </g>
+      <use href="#bean" transform="translate(61 343) rotate(28)"/>
+      <use href="#bean" transform="translate(94 376) rotate(-14)"/>
+      <use href="#bean" transform="translate(311 373) rotate(-49)"/>
+      <use href="#bean" transform="translate(340 367) rotate(38)"/>
+    </svg>
+    <section>
+      <h1>House Blend</h1>
+      <p>Whole bean · Medium roast · 340 g</p>
+      <div class="row line-item">
+        <strong>$24.00 each</strong>
+        <div class="stepper">
+          <button aria-label="Decrease quantity" id="decrease" disabled>−</button>
+          <output id="quantity" aria-label="Quantity">1</output>
+          <button aria-label="Increase quantity" id="increase">+</button>
+        </div>
+      </div>
+      <div class="row">Subtotal <output id="subtotal">$24.00</output></div>
+      <div class="row">Shipping <span>Free</span></div>
+      <div class="row total">Total <output id="total" aria-label="Total">$24.00</output></div>
+    </section>
+  </main>
+  <script>
+    const decrease = document.querySelector('#decrease');
+    const quantity = document.querySelector('#quantity');
+    const subtotal = document.querySelector('#subtotal');
+    const total = document.querySelector('#total');
+
+    function changeQuantity(delta) {
+      const count = Number(quantity.value) + delta;
+      quantity.value = count;
+      decrease.disabled = count === 1;
+      subtotal.value = '$' + (count * 24).toFixed(2);
+      // The earlier version updated the subtotal but left the order total stale.
+      if (location.pathname === '/after') total.value = subtotal.value;
+    }
+
+    decrease.onclick = () => changeQuantity(-1);
+    document.querySelector('#increase').onclick = () => changeQuantity(1);
+  </script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "fixproof",
+  "version": "0.1.0",
+  "description": "Run one Playwright scenario against two builds and capture evidence of a bug fix.",
+  "license": "MIT",
+  "repository": "github:zhangsirf/fixproof",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "bin": { "fixproof": "src/cli.mjs" },
+  "files": ["src", "examples", "README.zh-CN.md"],
+  "scripts": {
+    "demo": "node src/cli.mjs demo",
+    "compare": "node src/cli.mjs compare",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "playwright": "1.66.0"
+  }
+}
